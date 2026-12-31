@@ -1,1 +1,1 @@
-# holbertonschool-shell
+Repository for shell basics project
